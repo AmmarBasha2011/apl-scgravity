@@ -1,0 +1,20 @@
+{
+  "name": "scgravity",
+  "package": "scgravity",
+  "version": "1.0.0",
+  "title": "مكتبة scgravity — مكتبة scgravity للغة APL للغة APL",
+  "description": "مكتبة scgravity للغة APL. كلمات عربية للغة APL تلف حزمة scgravity.",
+  "entry": "scgravity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scgravity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scgravity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scgravity"
+}
