@@ -3,7 +3,7 @@
  "package": "scgravity",
  "version": "1.0.0",
  "title": "مكتبة scgravity للغة APL",
- "description": "مكتبة scgravity للغة APL. كلمات عربية للغة APL تلف حزمة scgravity.",
+ "description": "تفكيك التدفّقات بنموذج الجذب بأسماء عربية: التصنيف والتصفية.",
  "entry": "scgravity_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
